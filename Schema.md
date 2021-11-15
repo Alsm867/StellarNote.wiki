@@ -2,7 +2,7 @@
 
 ```js
 Table users {
-  id int [pk, increment] // auto-increment
+  id int [pk, increment]
   userName varchar [not null]
   email varchar [not null]
   hashedPassword varchar [not null]
