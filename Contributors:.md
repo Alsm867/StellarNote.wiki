@@ -1,1 +1,0 @@
-Sam Ortega [Linkedin](https://www.linkedin.com/in/sam-ortega-66677921a/)
