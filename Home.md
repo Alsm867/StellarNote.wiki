@@ -1,1 +1,1 @@
-Welcome to the StellerNote wiki!
+Welcome to the Stellar Note wiki!
